@@ -4,7 +4,7 @@ By Shaik Khaleed Basha
 
 Submitted on: March 6, 2026
 
-Verify My CS50 Certiciate Here: https://certificates.cs50.io/133edb17-6233-4ff2-8825-7dd816400278.pdf?size=letter
+Verify My CS50 Certificate Here: https://certificates.cs50.io/133edb17-6233-4ff2-8825-7dd816400278.pdf?size=letter
 
 ## Scope
 
